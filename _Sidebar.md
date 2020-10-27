@@ -29,4 +29,4 @@
 
 [React](React)
 
-[Webpack정복 - 필요성과 사용법](Webback)
+[Webpack정복 - 필요성과 사용법](Webpack)
