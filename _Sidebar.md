@@ -33,4 +33,4 @@
 
 [styled-components를 이용한 class없는 CSS스타일링](styled_components)
 
-[Passport Github 활용한 OAuth구현](Passport Github 활용한 OAuth구현)
+[Passport Github 활용한 OAuth구현](Passport-Github-활용한-OAuth구현)
