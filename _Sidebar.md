@@ -5,7 +5,7 @@
 
 [Github 사용 규칙]()
 
-[Git Commit Type]()
+[Git Commit Type](git_commit_type)
 
 [코딩 컨벤션]()
 
