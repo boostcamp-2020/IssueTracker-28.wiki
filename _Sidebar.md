@@ -18,6 +18,7 @@
 ## 스프린트 회의록
 
 [Week 1 day 1](Week1_Day1_회의록)
+
 [Week 1 day 2](Week1_Day2_회의록)
 
 ## 팀 회고록
