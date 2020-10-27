@@ -1,1 +1,7 @@
-test
+- [그라운드 룰](https://github.com/boostcamp-2020)
+- [설계](https://github.com/boostcamp-2020)
+- [회의록](https://github.com/boostcamp-2020)
+- [데일리 스크럼](https://github.com/boostcamp-2020)
+- [Use Case](https://github.com/boostcamp-2020)
+- [기술 공유](https://github.com/boostcamp-2020)
+- [팀 회고록](https://github.com/boostcamp-2020)
