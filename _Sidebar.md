@@ -1,8 +1,27 @@
-- [홈](https://github.com/boostcamp-2020/IssueTracker-28/wiki)
-- [그라운드 룰](https://github.com/boostcamp-2020)
-- [설계](https://github.com/boostcamp-2020)
-- [회의록](https://github.com/boostcamp-2020)
-- [데일리 스크럼](https://github.com/boostcamp-2020)
-- [Use Case](https://github.com/boostcamp-2020)
-- [기술 공유](https://github.com/boostcamp-2020)
-- [팀 회고록](https://github.com/boostcamp-2020)
+## Global
+[팀 그라운드 룰]()
+
+[프로젝트 설계]()
+
+[Github 사용 규칙]()
+
+[Git Commit Type]()
+
+[코딩 컨벤션]()
+
+[기타 논의]()
+
+## 데일리 스크럼 기록
+
+[Week 1](스크럼_기록_w1)
+
+## 스프린트 회의록
+
+[Week 1](Week1_Day1_회의록)
+
+## 팀 회고록
+
+[Week 1](팀_회고록_w1)
+
+## 기술 관련 공유
+
