@@ -1,12 +1,22 @@
-## Week1 day2 Todo
-- [x] 각 기능당 담당자 정하기
-- [x] 디렉토리 설정 (FE/BE)
-- [x] 그라운드 룰 정하기
-  - [x] 컨벤션(파일명, 변수명 등)
-  - [x] 브랜치 전략
-  - [x] commit, PR 규칙
-  - [x] issue, project 관리
-- [ ] CI도구 선정
+# 진행사항
+- 10:00 ~ 15:00
+  - [x] 각 기능당 담당자 정하기
+  - [x] 디렉토리 설정 (FE/BE)
+  - [x] 그라운드 룰 정하기
+    - [x] 컨벤션(파일명, 변수명 등)
+    - [x] 브랜치 전략
+    - [x] commit, PR 규칙
+    - [x] issue, project 관리
+  - [ ] CI도구 선정
+
+# Week1 day2 Todo
+
+- [ ] #1 Github OAuth(FE, BE)
+- [ ] #2 이슈 목록 컴포넌트 구현(FE)
+- [ ] #3 이슈 목록 API 구현(BE)
+- [ ] #6 필터 초기화(FE)
+- [ ] #7 팝업 필터 (컴포넌트만 만들기)
+
 
 # 그라운드 룰
 
@@ -62,19 +72,13 @@ master
     - comment 한개 이상씩 달아주기 
 
 - **폴더 구조**
-    - server
-    ![server](https://i.imgur.com/tqDboZC.png)
-    - client
-    ![client](https://i.imgur.com/AhU4Ilx.png)
+    - server<br>
+![server](https://i.imgur.com/tqDboZC.png)
+    - client<br>
+![client](https://i.imgur.com/AhU4Ilx.png)
 
-[1] : 1,2,3
-[2] : 4,5,9
-[3] : 6,7,8
-[4] : 10,11,12,13
-
-## Week1 day2 Todo
-- [ ] #1 Github OAuth(FE, BE)
-- [ ] #2 이슈 목록 컴포넌트 구현(FE)
-- [ ] #3 이슈 목록 API 구현(BE)
-- [ ] #6 필터 초기화(FE)
-- [ ] #7 팝업 필터 (컴포넌트만 만들기)
+## 1주차 issue
+- [1] : 1,2,3
+- [2] : 4,5,9
+- [3] : 6,7,8
+- [4] : 10,11,12,13
