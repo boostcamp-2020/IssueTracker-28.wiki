@@ -17,6 +17,7 @@
 - 컴포넌트 선언시에 function / 이하 나머지 함수는 Arrow Function을 사용
 - [참고](https://velog.io/@cada/%EC%9E%90%EB%B0%94%EC%8A%A4%ED%81%AC%EB%A6%BD%ED%8A%B8-%EC%BD%94%EB%94%A9-%EB%B0%8F-%EB%84%A4%EC%9D%B4%EB%B0%8D-%EC%BB%A8%EB%B2%A4%EC%85%98-1%ED%8E%B8)
 
+### Github 사용규칙
 - **git commit message rule** 
 ```
 [Feat] 기능 추가
