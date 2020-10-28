@@ -1,13 +1,11 @@
 ## 🐈Global
 [팀 그라운드 룰](team_ground_rule)
 
-[프로젝트 설계]()
+[프로젝트 설계](프로젝트_설계)
 
-[Github 사용 규칙]()
+[Github 사용 규칙](Github_사용_규칙)
 
-[Git Commit Type](git_commit_type)
-
-[코딩 컨벤션]()
+[코딩 컨벤션](코딩_컨벤션)
 
 [기타 논의]()
 
