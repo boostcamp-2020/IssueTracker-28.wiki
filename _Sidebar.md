@@ -27,7 +27,7 @@
 
 ## 📚기술 관련 공유
 
-[React](React)
+[React로 사고하기](React로_사고하기)
 
 [Webpack정복 - 필요성과 사용법](Webpack)
 
