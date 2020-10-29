@@ -5,6 +5,7 @@
 - Github OAuth 수정
 - 이슈 목록 페이지 style 수정
 - issue list에 context api 적용
+- 더미데이터를 이용한 검색 기능 구현
 
 ## 회의 안건
 - postman team 활용 -> API 문서화
