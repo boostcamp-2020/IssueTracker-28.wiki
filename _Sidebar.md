@@ -24,7 +24,7 @@
 </details>
 
 <details>
-  <summary>Week 4</summary>
+  <summary>Week 2</summary>
   <ul>
     <li><a href='https://github.com/boostcamp-2020/IssueTracker-28/wiki/Week2_Day1_%ED%9A%8C%EC%9D%98%EB%A1%9D'>day1</a></li>
     <li><a href='https://github.com/boostcamp-2020/IssueTracker-28/wiki/Week2_Day2_%ED%9A%8C%EC%9D%98%EB%A1%9D'>day2</a></li>
