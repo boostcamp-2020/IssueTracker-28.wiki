@@ -35,4 +35,3 @@
 
 [React에서 Context API 사용하기](React_Context_API_사용하기)
 
-[Sequelize 사용법](Sequelize 사용법)
