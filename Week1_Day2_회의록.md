@@ -12,8 +12,8 @@
 
 ## Week1 day2 Todo
 
-- [ ] #1 Github OAuth(FE, BE)
-- [ ] #2 이슈 목록 컴포넌트 구현(FE)
+- [x] #1 Github OAuth(FE, BE)
+- [x] #2 이슈 목록 컴포넌트 구현(FE)
 - [ ] #3 이슈 목록 API 구현(BE)
 - [ ] #6 필터 초기화(FE)
 - [ ] #7 팝업 필터 (컴포넌트만 만들기)
