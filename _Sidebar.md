@@ -7,17 +7,41 @@
 
 [코딩 컨벤션](코딩_컨벤션)
 
-[기타 논의]()
-
 ## 🏃‍♀️데일리 스크럼 기록
 
 [Week 1](스크럼_기록_w1)
 
 ## 📝스프린트 회의록
 
-[Week 1 day 1](Week1_Day1_회의록)
+<details>
+  <summary>Week 1</summary>
+  <ul>
+    <li><a href='https://github.com/boostcamp-2020/IssueTracker-28/wiki/Week1_Day1_%ED%9A%8C%EC%9D%98%EB%A1%9D'>day1</a></li>
+    <li><a href='https://github.com/boostcamp-2020/IssueTracker-28/wiki/Week1_Day2_%ED%9A%8C%EC%9D%98%EB%A1%9D'>day2</a></li>
+    <li><a href='https://github.com/boostcamp-2020/IssueTracker-28/wiki/Week1_Day3_%ED%9A%8C%EC%9D%98%EB%A1%9D'>day3</a></li>
+    <li><a href='https://github.com/boostcamp-2020/IssueTracker-28/wiki/Week1_Day4_%ED%9A%8C%EC%9D%98%EB%A1%9D'>day4</a></li>
+  </ul>
+</details>
 
-[Week 1 day 2](Week1_Day2_회의록)
+<details>
+  <summary>Week 4</summary>
+  <ul>
+    <li><a href='https://github.com/boostcamp-2020/IssueTracker-28/wiki/Week2_Day1_%ED%9A%8C%EC%9D%98%EB%A1%9D'>day1</a></li>
+    <li><a href='https://github.com/boostcamp-2020/IssueTracker-28/wiki/Week2_Day2_%ED%9A%8C%EC%9D%98%EB%A1%9D'>day2</a></li>
+    <li><a href='https://github.com/boostcamp-2020/IssueTracker-28/wiki/Week2_Day3_%ED%9A%8C%EC%9D%98%EB%A1%9D'>day3</a></li>
+    <li><a href='https://github.com/boostcamp-2020/IssueTracker-28/wiki/Week2_Day4_%ED%9A%8C%EC%9D%98%EB%A1%9D'>day4</a></li>
+  </ul>
+</details>
+
+<details>
+  <summary>Week 3</summary>
+  <ul>
+    <li><a href='https://github.com/boostcamp-2020/IssueTracker-28/wiki/Week3_Day1_%ED%9A%8C%EC%9D%98%EB%A1%9D'>day1</a></li>
+    <li><a href='https://github.com/boostcamp-2020/IssueTracker-28/wiki/Week3_Day2_%ED%9A%8C%EC%9D%98%EB%A1%9D'>day2</a></li>
+    <li><a href='https://github.com/boostcamp-2020/IssueTracker-28/wiki/Week3_Day3_%ED%9A%8C%EC%9D%98%EB%A1%9D'>day3</a></li>
+    <li><a href='https://github.com/boostcamp-2020/IssueTracker-28/wiki/Week3_Day4_%ED%9A%8C%EC%9D%98%EB%A1%9D'>day4</a></li>
+  </ul>
+</details>
 
 ## 🌙팀 회고록
 
