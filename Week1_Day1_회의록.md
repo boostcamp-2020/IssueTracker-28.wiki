@@ -1,4 +1,4 @@
-## 진행상황
+## 진행사황
 - 11:00 ~ 12:00 아이스브레이킹
 - 13:00 ~ 18:00
   - [x] Backlog 작성
@@ -157,7 +157,6 @@
 
 ## ERD 설계
 ![image](https://user-images.githubusercontent.com/26537048/97155012-09287600-17b8-11eb-8ac7-836dba20f839.png)
-
 
 ## Week1 day2 Todo
 - [ ] 각 기능당 담당자 정하기
