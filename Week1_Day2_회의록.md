@@ -1,4 +1,4 @@
-# 진행사항
+## 진행사항
 - 10:00 ~ 15:00
   - [x] 각 기능당 담당자 정하기
   - [x] 디렉토리 설정 (FE/BE)
@@ -9,7 +9,7 @@
     - [x] issue, project 관리
   - [ ] CI도구 선정
 
-# Week1 day2 Todo
+## Week1 day2 Todo
 
 - [ ] #1 Github OAuth(FE, BE)
 - [ ] #2 이슈 목록 컴포넌트 구현(FE)
@@ -18,7 +18,7 @@
 - [ ] #7 팝업 필터 (컴포넌트만 만들기)
 
 
-# 그라운드 룰
+## 그라운드 룰
 
 ### 네이밍 컨벤션
 > 클래스
@@ -77,7 +77,7 @@ master
     - client<br>
 ![client](https://i.imgur.com/AhU4Ilx.png)
 
-## 1주차 issue
+## 1주차 Backlog 나누기
 - [1] : 1,2,3
 - [2] : 4,5,9
 - [3] : 6,7,8
