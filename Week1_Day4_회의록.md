@@ -31,3 +31,59 @@
 - userState를 어떻게 상태관리 할것인지 논의할 필요 있음 (현재 useEffect를 사용하여 쿠키값으로 유저 상태를 업데이트 시도했으나 오류발생)
 - GitHub oAuth의 Cors 이슈 해결방법은 따로 없는지 고민해보면 좋을 것
 
+## Issue
+### React Router에서 특정 URL 접속 시(url 입력) 페이지를 찾을 수 없는 문제 원인 및 해결 방법
+
+- webpack.config.js에서 `historyApiFallback:true` 추가하기
+- 브라우저가 해당 Router를 서버에 먼저 요청을 보내기 때문!
+
+```jsx
+// webpack.config.js
+devServer: {
+    contentBase: path.join(__dirname, 'public/'),
+    port: 8080,
+    publicPath: 'http://localhost:8080/dist/',
+    hotOnly: true,
+    open: true,
+    historyApiFallback: true,
+  },
+```
+
+### React에서 async/await 사용하기
+
+- 아래와 같이 `babel-polyfill` 설치
+- webpack.config.js에서 `**entry: { app: ['babel-polyfill', './src/index.js'] }`** 추가하기
+- 이후 별다른 import 없이 async/await 문법 사용 가능
+
+```jsx
+npm i install babel-polyfill
+```
+
+```jsx
+// 기존
+entry: { app: './src/index.js' },
+// 수정 후
+entry: { app: ['babel-polyfill', './src/index.js'] },
+```
+
+### axios 사용 시, catch구문에서 Response Date 받는 방법
+
+→ 보통 서버에서 원하는 결과나 상태를 얻지 못할때 then()이 아닌 catch()로 넘어가게 된다
+
+→ 이때 `error.response` 를 통해 해당 데이터를 사용할 수 있음!
+
+```jsx
+axios
+    .get('http://localhost:3000/api/auth/test', {
+      headers:{
+        Authorization: token
+      }
+    })
+    .then((result) => {
+      console.log("성공: ",result.data)})
+    .catch((error) => {
+      console.log("실패: ",error.response)
+    })
+```
+![image](https://user-images.githubusercontent.com/60457112/97650948-403fa580-1a9e-11eb-9ce0-61d241055309.png)
+
