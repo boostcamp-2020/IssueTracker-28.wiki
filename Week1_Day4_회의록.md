@@ -19,10 +19,15 @@
 - Context API 적용 -> 월요일에 같이 의논
 - webpack에서 proxy 설정하고 utils에 axios.create로 코드 간단히 만들기
 
-
 ## 문제 해결
 - GitHub OAuth 요청시 cors 문제 발생 
   - jwt를 session으로 변경하고 해결
   - 로그인 성공 시 res.send()를 사용해 main page로 redirection
 - api 받아오는 중 문제 발생
   - 응답 구조 수정 후 해결
+
+## 논의할 점
+- 현재 oAuth를 세션방식으로 변경, cookie에 저장 뒤 res.send로 클라이언트에 리다이렉트하여 쿠키값을 유지하였음. 해당 방식에서 개선할 점은 없는지 논의할 필요 있음.
+- userState를 어떻게 상태관리 할것인지 논의할 필요 있음 (현재 useEffect를 사용하여 쿠키값으로 유저 상태를 업데이트 시도했으나 오류발생)
+- GitHub oAuth의 Cors 이슈 해결방법은 따로 없는지 고민해보면 좋을 것
+
