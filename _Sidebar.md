@@ -59,4 +59,4 @@
 
 [React에서 Context API 사용하기](React_Context_API_사용하기)
 
-[Sequelize 사용법](https://github.com/boostcamp-2020/IssueTracker-28/wiki/Sequelize-%EC%82%AC%EC%9A%A9%EB%B2%95)
+[Sequelize 사용법](Sequelize_사용법)
