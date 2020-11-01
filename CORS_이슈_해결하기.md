@@ -82,7 +82,8 @@ CORS 이슈를 해결할 수 있다.
 ### 3) Webpack설정 / package.json 설정 (프론트)
 
 > package.json으로 설정하는 경우    
-웹팩 개발서버의 proxy 설정은 원래 웹팩 설정을 통해서 적용을 하지만,    
+.        
+웹팩 개발서버의 proxy 설정은 원래 웹팩 설정을 통해서 적용을 하지만,      
 **CRA 를 통해 만든 리액트 프로젝트에서는 package.json 에서 "proxy" 값을 설정하여 쉽게 적용 할 수 있다.**
 
 package.json의 맨 아래에 다음과 같이 "proxy" 값을 설정하자.
@@ -107,8 +108,9 @@ package.json의 맨 아래에 다음과 같이 "proxy" 값을 설정하자.
 그 다음에는, api/posts.js 파일을 열어서 http://localhost:4000/posts 대신에 /posts URL 로 요청을 하도록 하면 된다.    
 이렇게 요청하는 주소의 도메인이 생략된 경우엔 현재 페이지의 도메인(지금의 경우 http://localhost:3000)을 가르키게 된다.    
 
-> webpack으로 설정하는 경우
-서버 응답 헤더를 추가할 필요없이 웹팩 개발 서버에서 api 서버로 프록싱할 수 있다.    
+> webpack으로 설정하는 경우    
+.    
+서버 응답 헤더를 추가할 필요없이 웹팩 개발 서버에서 api 서버로 프록싱할 수 있다.     
 웹팩 개발 서버는 proxy 속성으로 이를 지원한다.    
 ```
 // webpack.config.js
