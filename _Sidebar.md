@@ -69,4 +69,4 @@
 
 [Sequelize 사용법](Sequelize_사용법)
 
-[CORS이슈 해결하기] (CORS_이슈_해결하기)
+[CORS 이슈 해결하기](CORS_이슈_해결하기)
