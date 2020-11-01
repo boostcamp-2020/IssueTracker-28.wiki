@@ -68,3 +68,5 @@
 [React에서 Context API 사용하기](React_Context_API_사용하기)
 
 [Sequelize 사용법](Sequelize_사용법)
+
+[CORS이슈 해결하기] (CORS_이슈_해결하기)
