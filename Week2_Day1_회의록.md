@@ -3,6 +3,7 @@
 - [x] context 사용 논의
     - context의 util 파일 삭제
     - 상태 관리가 필요한 데이터 지정
+    - context 부분 리팩토링
 - [x] 새로운 이슈 생성 화면 component 나누기
 - [ ] 서버 배포(로그인 가능한 버전까지)
 
