@@ -7,3 +7,6 @@
 - [J046_김예진](https://github.com/johnyejin)
 - [J139_이상경](https://github.com/sang-gyeong)
 - [J216_한예지](https://github.com/yeji9175)
+
+## Backlog
+[Backlog](https://docs.google.com/spreadsheets/d/1f15KqGfikBH02JvfGa72TzddGWHZJuhcbYwDlYVoACI/edit#gid=818185635)
