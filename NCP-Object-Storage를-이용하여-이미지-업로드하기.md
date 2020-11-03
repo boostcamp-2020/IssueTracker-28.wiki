@@ -57,7 +57,6 @@ npm install axios
 
 ```jsx
 import axios from 'axios';
-const NCP_URL = 'https://kr.object.ncloudstorage.com/issue/'
 const submitHandler = (event) => {
     if (event.target.files !== null) {
       //FormData 생성
@@ -71,7 +70,7 @@ const submitHandler = (event) => {
         })
         .then((res) => {
           //응답으로 받은 url 저장하기 (응답 내용의 표시나 방법은 백엔드와 결정해야한다.)
-          setImgPath(NCP_URL + res.data);
+          setImgPath(res.data);
         })
         //에러가 날 경우 처리
         .catch((error) => {
@@ -84,14 +83,16 @@ const submitHandler = (event) => {
 ## 3. BE에서 요청받은 객체를 이용하여 NCP에 등록 후, 응답으로 주소값 반환
 
 ```jsx
-npm install multer aws-sdk
+npm install multer multer-s3 aws-sdk
 ```
 
 **multer** : 프론트로부터 받은 파일에 대한 처리를 도와주는 라이브러리
 
+**multer-s3** : 업로드된 파일을 NCP에 바로 업로드할 수 있도록 도와주는 라이브러리
+
 **aws-sdk** : AWS S3에서 제공하는 Javascript SDK를 이용할 때 필요한 라이브러리
 
-### 3-1) 이미지를 NCP에 업로드 해주는 과정
+### 3-1) NCP S3 설정
 
 아래의 코드는 네이버에서 제공해주는 예제 코드입니다
 
@@ -103,60 +104,32 @@ npm install multer aws-sdk
 
 이후, 얻어온 키는 환경변수 설정을 통해 ⭐**Private**⭐하게 보관해줍니다
 
-**bucket_name**과 **object_name** 변수는 원하는 이름으로 바꾸어줍니다
-
-**local_file_path** 변수는 이후 multer를 통해 얻어온 file의 경로로 바꾸어줄 예정이므로 지금은 변경할 필요가 없습니다
-
 ```jsx
 const AWS = require('aws-sdk');
-const fs = require('fs');
+const multer = require('multer');
+const multerS3 = require('multer-s3');
+const path = require('path');
+
 const endpoint = new AWS.Endpoint('https://kr.object.ncloudstorage.com');
 const region = 'kr-standard';
-const access_key = 'ACCESS_KEY';
-const secret_key = 'SECRET_KEY';
+const access_key = process.env.ACCESS_KEY;
+const secret_key = process.env.SECRET_KEY;
 
 const S3 = new AWS.S3({
-    endpoint: endpoint,
-    region: region,
-    credentials: {
-        accessKeyId : access_key,
-        secretAccessKey: secret_key
-    }
+  endpoint,
+  region,
+  credentials: {
+    accessKeyId: access_key,
+    secretAccessKey: secret_key,
+  },
 });
-
-const bucket_name = 'sample-bucket';
-const local_file_path = '/tmp/test.txt';
-
-(async () => {
-
-    let object_name = 'sample-folder/';
-    // create folder
-    await S3.putObject({
-        Bucket: bucket_name,
-        Key: object_name
-    }).promise();
-
-    object_name = 'sample-object';
-
-    // upload file
-    await S3.putObject({
-        Bucket: bucket_name,
-        Key: object_name,
-        ACL: 'public-read',
-        // ACL을 지우면 전체공개가 되지 않습니다.
-        Body: fs.createReadStream(local_file_path)
-    }).promise();
-
-})();
 ```
 
-### 3-2) 프론트에서 요청을 보낸 이미지를 처리하는 과정
+### 3-2) 프론트에서 요청을 보낸 이미지를 업로드하는 과정
 
 우선 '/test'로 post 요청을 처리하기 위해 다음과 같이 router를 작성해 줍니다
 
-이후 multer storage를 작성해줍니다.
-
-프론트에서 요청을 보낸 이미지는 **cb(null ,'uploads/')** 를 통해 upload폴더에 저장됩니다
+이후 multer storage를 **multer-s3** 라이브러리를 이용하여 작성해줍니다.
 
 이때 저장되는 파일의 이름을 **중복방지를 위해** **현재시간**으로 설정해줍니다
 
@@ -165,20 +138,27 @@ const local_file_path = '/tmp/test.txt';
 ```jsx
 const router = require('express').Router();
 const multer = require('multer');
+const multerS3 = require('multer-s3');
 const path = require('path');
 
 const upload = multer({
-  storage: multer.diskStorage({
-    destination: function (req, file, cb) {
-      cb(null, 'uploads/');
-    },
-    filename: function (req, file, cb) {
+  storage: multerS3({
+    s3: S3, // 위에서 정의한 S3 Object
+    bucket: 'issue', // 버킷 이름
+    contentType: multerS3.AUTO_CONTENT_TYPE, // 자동을 콘텐츠 타입 세팅
+    acl: 'public-read', // 클라이언트에서 자유롭게 가용하기 위함
+    key: (req, file, cb) => {
       cb(null, new Date().valueOf() + path.extname(file.originalname));
     },
   }),
+  limits: { fileSize: 5 * 1024 * 1024 }, // 용량 제한
 });
 
-router.post('/test', upload.single('filename'), test);
+router.post('/test', controller.upload.single('filename'), (req, res) => {
+  res.send(req.file.location);
+};
+
+module.exports = router;
 ```
 
 multer를 등록해주면 라우터에서 다음과 같이 사용할 수 있습니다
@@ -192,69 +172,47 @@ console.log(req.file)
 
 ### 3-3) 코드 정리
 
-**local_file_name** : 로컬 파일의 경로이며, upload 폴더 안에 있는 파일의 경로를 의미한다
-
-**object_name** : NCP에 올라가게 될 파일의 이름을 의미한다
-
-프론트는 NCP에 올라가게 될 파일의 이름이 필요하니 **req.file.filename** 변수를 보내줍니다
+프론트는 NCP에 올라가게 될 파일의 위치가 필요하니 req.file.location변수를 보내줍니다
 
 ```jsx
 const router = require('express').Router();
-
 const AWS = require('aws-sdk');
-const fs = require('fs');
 const multer = require('multer');
+const multerS3 = require('multer-s3');
+
 const path = require('path');
+
+const endpoint = new AWS.Endpoint('https://kr.object.ncloudstorage.com');
+const region = 'kr-standard';
+const access_key = process.env.ACCESS_KEY;
+const secret_key = process.env.SECRET_KEY;
+
+const S3 = new AWS.S3({
+  endpoint,
+  region,
+  credentials: {
+    accessKeyId: access_key,
+    secretAccessKey: secret_key,
+  },
+});
+
 const upload = multer({
-  storage: multer.diskStorage({
-    destination: function (req, file, cb) {
-      cb(null, 'uploads/');
-    },
-    filename: function (req, file, cb) {
+  storage: multerS3({
+    s3: S3,
+    bucket: 'issue', // 버킷 이름
+    contentType: multerS3.AUTO_CONTENT_TYPE, // 자동을 콘텐츠 타입 세팅
+    acl: 'public-read', // 클라이언트에서 자유롭게 가용하기 위함
+    key: (req, file, cb) => {
       cb(null, new Date().valueOf() + path.extname(file.originalname));
     },
   }),
+  limits: { fileSize: 5 * 1024 * 1024 }, // 용량 제한
 });
 
-const test = (req, res) => {
-  const file = req.file;
-  const endpoint = new AWS.Endpoint('https://kr.object.ncloudstorage.com');
-  const region = 'kr-standard';
-  const access_key = process.env.ACCESS_KEY;
-  const secret_key = process.env.SECRET_KEY;
-  const S3 = new AWS.S3({
-    endpoint,
-    region,
-    credentials: {
-      accessKeyId: access_key,
-      secretAccessKey: secret_key,
-    },
-  });
-
-  const bucket_name = 'issue';
-  const local_file_name = file.path;
-  const object_name = file.filename;
-
-  let options = {
-    partSize: 5 * 1024 * 1024,
-  };
-
-  (async () => {
-    await S3.upload(
-      {
-        Bucket: bucket_name,
-        Key: object_name,
-        Body: fs.createReadStream(local_file_name),
-        ACL: 'public-read',
-        ContentType: 'image/png',
-      },
-      options
-    ).promise();
-  })();
-  res.send(req.file.filename);
+router.post('/test', controller.upload.single('filename'), (req, res) => {
+  res.send(req.file.location);
 };
 
-router.post('/test', upload.single('filename'), test);
 module.exports = router;
 ```
 
@@ -323,26 +281,6 @@ ContentType: 'image/png'**
       options
     ).promise();
   })();
-```
-
-### 2) 로컬에 이미지 파일을 계속 저장해야 되는지 의문
-
-→ A사의 S3서비스를 이용하면 multer-s3 라이브러리를 통해, 로컬을 걸치지 않고 등록할 수 있다는 사실을 알게 되었다
-
-→ 우리가 작성한 코드에서 upload를 작성한 부분만 다른데, 이 부분을 어떻게 적용할 수 있는지 더 공부해야 할 것 같다
-
-```jsx
-const upload = multer({
-  storage: multerS3({
-    s3: s3,
-    bucket: 'issue',
-    key: function(req, file, cb) {
-      const extension = path.extname(file.originalname);
-      cb(null, Date.now().toString() + extension);
-    },
-    acl: 'public-read-write',
-  }),
-});
 ```
 
 > 참고자료
