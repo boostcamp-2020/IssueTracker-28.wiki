@@ -344,3 +344,13 @@ const upload = multer({
   }),
 });
 ```
+
+> 참고자료
+
+[https://docs.ncloud.com/ko/storage/storage-8-4.html](https://docs.ncloud.com/ko/storage/storage-8-4.html)
+
+[https://docs.aws.amazon.com/AWSJavaScriptSDK/latest/AWS/S3.html#putObject-property](https://docs.aws.amazon.com/AWSJavaScriptSDK/latest/AWS/S3.html#putObject-property)
+
+[https://krpeppermint100.medium.com/js-react에서-express로-이미지-파일-올리기-multer-f398adf6dbdd](https://krpeppermint100.medium.com/js-react%EC%97%90%EC%84%9C-express%EB%A1%9C-%EC%9D%B4%EB%AF%B8%EC%A7%80-%ED%8C%8C%EC%9D%BC-%EC%98%AC%EB%A6%AC%EA%B8%B0-multer-f398adf6dbdd)
+
+[https://victorydntmd.tistory.com/39](https://victorydntmd.tistory.com/39)
