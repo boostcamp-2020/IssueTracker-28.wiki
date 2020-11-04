@@ -24,9 +24,9 @@
 **한예지**
 * 전체 사용자 목록 조회 API 구현
 * redirect(개발/배포인지에 따라 처리 다르게 구현)
-* 미들웨어 폴더 생성
-  *parameter, body 인자 체크하는 validator.js 구현
-  *express-validator 사용
+* 미들웨어 폴더 생성    
+  *parameter, body 인자 체크하는 validator.js 구현    
+  *express-validator 사용    
 * header 컴포넌트 구현
 
 
