@@ -163,7 +163,7 @@ module.exports = router;
 
 multer를 등록해주면 라우터에서 다음과 같이 사용할 수 있습니다
 
-![image](https://user-images.githubusercontent.com/60457112/97983838-3ceb4780-1e19-11eb-85bc-2804e0ac644e.png)
+![image](https://user-images.githubusercontent.com/60457112/98326095-bc546300-2033-11eb-8c7c-6640c1a83e70.png)
 
 ```jsx
 const file = req.file
