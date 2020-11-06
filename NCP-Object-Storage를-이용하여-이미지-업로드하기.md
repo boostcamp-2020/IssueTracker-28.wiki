@@ -14,7 +14,7 @@
 
 1. NCP([https://www.ncloud.com/](https://www.ncloud.com/)) 사이트에서 Object 생성
 2. FE에서 선택한 이미지 파일을 서버에 요청보내는 코드 작성
-3. BE에서 요청받은 객체를 로컬에 저장 및 NCP에 업로드 후, 응답으로 주소값 반환
+3. BE에서 요청받은 객체를 NCP에 업로드 후, 응답으로 주소값 반환
 4. FE에서 응답받은 주소값으로 마크다운 형식으로 작성
 
 ## 1. Naver Cloud 사이트에서 Object 생성하기
