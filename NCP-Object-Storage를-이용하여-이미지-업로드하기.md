@@ -154,7 +154,7 @@ const upload = multer({
   limits: { fileSize: 5 * 1024 * 1024 }, // 용량 제한
 });
 
-router.post('/test', controller.upload.single('filename'), (req, res) => {
+router.post('/test', upload.single('filename'), (req, res) => {
   res.send(req.file.location);
 };
 
@@ -209,7 +209,7 @@ const upload = multer({
   limits: { fileSize: 5 * 1024 * 1024 }, // 용량 제한
 });
 
-router.post('/test', controller.upload.single('filename'), (req, res) => {
+router.post('/test', upload.single('filename'), (req, res) => {
   res.send(req.file.location);
 };
 
