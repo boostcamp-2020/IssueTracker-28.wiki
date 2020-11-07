@@ -40,3 +40,7 @@ function App() {
 
 export default App;
 ```
+
+## 참고
+- [벨로퍼트님-리액트 라우터 사용하기](https://velopert.com/3417)
+- [김정환님-리액트 라우터 사용하기](https://jeonghwan-kim.github.io/dev/2019/07/08/react-router-ts.html)
