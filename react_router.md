@@ -26,18 +26,16 @@ import { Home, About, Posts } from 'pages';
 import Menu from 'components/Menu';
 
 function App() {
-    render() {
-        return (
-            <BrowserRouter>
-                <Switch>
-                    <Route exact path="/" component={Home}/>
-                    <Route path="/about/:name" component={About}/>
-                    <Route path="/about" component={About}/>
-                    <Redirect path="*" to="/" />
-                </Switch>
-            </BrowserRouter>
-        );
-    }
+    return (
+        <BrowserRouter>
+            <Switch>
+                <Route exact path="/" component={Home}/>
+                <Route path="/about/:name" component={About}/>
+                <Route path="/about" component={About}/>
+                <Redirect path="*" to="/" />
+            </Switch>
+        </BrowserRouter>
+    );
 }
 
 export default App;
