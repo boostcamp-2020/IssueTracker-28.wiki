@@ -3,9 +3,9 @@
 
 ## 👩‍👩‍👧‍👦 Members
 [J032_김동현](dooking)
-[J046_김예진]()
-[J139_이상경]()
-[J216_한예지]()
+[J046_김예진](johnyejin)
+[J139_이상경](sang-gyeong)
+[J216_한예지](yeji9175)
 
 ## Backlog
 [Backlog]()
