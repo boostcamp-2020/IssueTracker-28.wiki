@@ -52,10 +52,10 @@
     * profileImg 추가
 
 ## 역할 분담 🔥
-* 동현 : 
-* 예진 : 
-* 예지
-* 상경 : 
+* 동현 : Issue, Comment 삭제, 테스트 코드 공부
+* 예진 : Mentioning 필터 적용, 테스트 코드 공부
+* 예지 : Sidebar 이벤트, api 적용, 테스트 코드 공부
+* 상경 : Label 페이지 렌더링, 시간 오류 수정, 테스트 코드 공부
 
 ## 회의 안건 👀
 * Context API vs Props 뭐가 더 편한지 논의
