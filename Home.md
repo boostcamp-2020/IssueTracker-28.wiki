@@ -19,3 +19,6 @@
 
 ## 📚 Backlog
 [Backlog](https://docs.google.com/spreadsheets/d/1f15KqGfikBH02JvfGa72TzddGWHZJuhcbYwDlYVoACI/edit#gid=818185635)
+
+## 🛠 기술 공유
+[Backlog](https://docs.google.com/spreadsheets/d/1f15KqGfikBH02JvfGa72TzddGWHZJuhcbYwDlYVoACI/edit#gid=818185635)
