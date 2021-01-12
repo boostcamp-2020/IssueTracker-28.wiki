@@ -1,17 +1,17 @@
 ## 목표
 
-passport-github를 이용하여 Github 소셜 로그인 구현하기!
+passport-github를 이용하여 GitHub 소셜 로그인 구현하기!
 
 ## 설계
 
-1. Social Login 서비스는 Github를 이용한다.
+1. Social Login 서비스는 GitHub를 이용한다.
 2. Passport를 통해 인증 미들웨어방식을 사용하며, session을 통해 유저정보를 저장한다.
-3. 로그인페이지에서 Github 로그인 버튼을 클릭하면 Github 로그인으로 넘어간다.
+3. 로그인페이지에서 GitHub 로그인 버튼을 클릭하면 GitHub 로그인으로 넘어간다.
 4. 소셜로그인이 완료되면 인증이 완료되며 루트페이지('/')에 접속할 수 있게 된다.
 5. 만약 로그인을 하지 않고 페이지에 접속하게 되면 로그인페이지로 redirect 된다.
 
-## Github Application 등록
->[Github Application 등록](https://github.com/settings/developers)
+## GitHub Application 등록
+>[GitHub Application 등록](https://github.com/settings/developers)
 ![image](https://user-images.githubusercontent.com/60457112/97327902-c8645600-18b8-11eb-9f81-4a3e5436d1b1.png)
 1. 다음과 같이 작성 후, **Register application** 클릭
 2. 이후 새롭게 만들어진 application 정보를 확인할 수 있는데, `Client ID`와 `Client Secret` 키는 **Private**하게 보관해야함!
