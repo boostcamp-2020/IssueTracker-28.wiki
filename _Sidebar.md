@@ -76,8 +76,6 @@
 
 ## 📚 기술 관련 공유
 
-[React로 사고하기](React로_사고하기)
-
 [Webpack정복 - 필요성과 사용법](Webpack)
 
 [styled-components를 이용한 class없는 CSS스타일링](styled_components)
