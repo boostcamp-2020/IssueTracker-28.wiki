@@ -25,7 +25,6 @@
 [Backlog](https://docs.google.com/spreadsheets/d/1f15KqGfikBH02JvfGa72TzddGWHZJuhcbYwDlYVoACI/edit#gid=818185635)
 
 ## 🛠 기술 공유
-[0] [React로 사고하기](https://github.com/boostcamp-2020/IssueTracker-28/wiki/React%EB%A1%9C_%EC%82%AC%EA%B3%A0%ED%95%98%EA%B8%B0)  
 [1] [Webpack정복 - 필요성과 사용법](https://github.com/boostcamp-2020/IssueTracker-28/wiki/styled_components)  
 [2] [styled-components를 이용한 class없는 CSS스타일링](https://github.com/boostcamp-2020/IssueTracker-28/wiki/styled_components)  
 [3] [Passport Github 활용한 OAuth구현](https://github.com/boostcamp-2020/IssueTracker-28/wiki/Passport-Github-%ED%99%9C%EC%9A%A9%ED%95%9C-OAuth%EA%B5%AC%ED%98%84)  
